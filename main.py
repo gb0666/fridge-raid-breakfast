@@ -31,3 +31,15 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# ---
+# Entry notes (Fridge Raid Breakfast, make.fun):
+# - One complete 10-minute high-protein student breakfast recipe,
+#   built from ordinary fridge staples (eggs, oats, yogurt, bread,
+#   frozen veg) with a catchy name, ingredients with amounts, numbered
+#   steps, and protein per serving.
+# - The program writes exactly that recipe text to /output/entry.txt:
+#   UTF-8, within the competition's length gate, no trailing newline.
+# - Nothing below changes the output: this block is documentation only,
+#   kept so the entry's intent stays readable next to the code that
+#   produces it.
